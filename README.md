@@ -12,6 +12,7 @@ Private / unshareable skills live in the sibling repo `skills-private`.
 claude plugin marketplace add meteoFurletov/skills
 claude plugin install meteof-skills@meteof-skills
 claude plugin install balka@meteof-skills
+claude plugin install balka-changes@meteof-skills
 ```
 
 Or, from inside a Claude Code session, `/plugin marketplace add meteoFurletov/skills`
@@ -23,6 +24,7 @@ then `/plugin install <name>@meteof-skills`.
 | --- | --- |
 | `meteof-skills` | The skills below. The repo root is this plugin. |
 | [balka](https://github.com/meteoFurletov/balka) | The six-stage AI-native SDLC playbook — intent, design with Gherkin scenarios, plan and build, test, deploy, maintain — as slash commands with opt-in hooks and a reflect step. |
+| [balka-changes](https://github.com/meteoFurletov/balka-changes) | A panel for the Claude desktop app: your Balka changes across all chats, the stage of each, and the chat that handles each stage. |
 
 To work on a skill locally without installing, symlink it:
 

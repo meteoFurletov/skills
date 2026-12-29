@@ -21,6 +21,15 @@
       },
       "description": "The six-stage AI-native SDLC playbook — intent, design with Gherkin scenarios, plan and build, test, deploy, maintain — as slash commands with opt-in hooks and a reflect step.",
       "category": "productivity"
+    },
+    {
+      "name": "balka-changes",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/meteoFurletov/balka-changes.git"
+      },
+      "description": "A panel for the Claude desktop app: your Balka changes across all chats, the stage of each, and the chat that handles each stage.",
+      "category": "productivity"
     }
   ]
 }

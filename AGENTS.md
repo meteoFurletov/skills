@@ -2,7 +2,8 @@
 
 Public collection of agent skills, shipped as the `meteof-skills` Claude Code
 plugin from a marketplace that lives in this repo. The marketplace also lists
-`balka`, which lives in its own repo (`../balka`). Private counterpart:
+`balka` (`../balka`) and `balka-changes` (`../balka-changes`), each in its own
+repo. Private counterpart:
 `../skills-private`.
 
 ## Layout
@@ -28,8 +29,8 @@ plugin from a marketplace that lives in this repo. The marketplace also lists
   carries one line per skill and its license.
 - A skill carrying an upstream license keeps its own `LICENSE` file inside its
   directory and is listed in the README licensing section. The repo default is MIT.
-- `balka` versions in its own repo. Its entry here changes only when its name,
-  source or description does.
+- `balka` and `balka-changes` version in their own repos. Their entries here
+  change only when their name, source or description does.
 - Validate before committing: `claude plugin validate .`
 - An installed plugin's skill descriptions load into every session. Keep the
   count low and the wording tight.
