@@ -10,8 +10,8 @@ repo. Private counterpart:
 
 - `.claude-plugin/marketplace.json` — marketplace manifest, one entry per plugin.
   The `meteof-skills` entry uses `"source": "./"` because the repo root *is* that
-  plugin; `balka` points at `https://github.com/meteoFurletov/balka.git` by
-  `url` source. Not the `github` shorthand: that clones over SSH and fails for
+  plugin; the others point at their repos' `https://` addresses by `url` source.
+  Not the `github` shorthand: that clones over SSH and fails for
   anyone without GitHub SSH keys.
 - `.claude-plugin/plugin.json` — the `meteof-skills` manifest. Bump `version` on
   every release.
@@ -29,8 +29,12 @@ repo. Private counterpart:
   carries one line per skill and its license.
 - A skill carrying an upstream license keeps its own `LICENSE` file inside its
   directory and is listed in the README licensing section. The repo default is MIT.
-- `balka` and `balka-changes` version in their own repos. Their entries here
-  change only when their name, source or description does.
+- `balka-changes` versions in its own repo. Its entry here changes only when its
+  name, source or description does.
+- The `balka` entry is pinned by `sha` to 0.7.0, the last version that was a
+  plugin. Do not unpin it: Balka's `main` has no plugin files, so an install from
+  there succeeds and adds nothing. Removing the entry breaks the projects that
+  still use the plugin.
 - Validate before committing: `claude plugin validate .`
 - An installed plugin's skill descriptions load into every session. Keep the
   count low and the wording tight.

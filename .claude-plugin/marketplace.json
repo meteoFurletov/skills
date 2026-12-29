@@ -17,9 +17,10 @@
       "name": "balka",
       "source": {
         "source": "url",
-        "url": "https://github.com/meteoFurletov/balka.git"
+        "url": "https://github.com/meteoFurletov/balka.git",
+        "sha": "90f575a4d847500d2e79cfbbe65084e499685e2e"
       },
-      "description": "The six-stage AI-native SDLC playbook — intent, design with Gherkin scenarios, plan and build, test, deploy, maintain — as slash commands with opt-in hooks and a reflect step.",
+      "description": "Balka 0.7.0, the last version made as a Claude Code plugin: the six-stage playbook as slash commands, skills and opt-in hooks. For projects that already use it. Balka today works with any agent and needs no plugin: see its repository.",
       "category": "productivity"
     },
     {
